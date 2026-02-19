@@ -1,7 +1,12 @@
 self.__BUILD_MANIFEST = {
   "__rewrites": {
     "afterFiles": [],
-    "beforeFiles": [],
+    "beforeFiles": [
+      {
+        "source": "/badge-web//_next/:path+",
+        "destination": "/badge-web/_next/:path+"
+      }
+    ],
     "fallback": []
   },
   "sortedPages": [
